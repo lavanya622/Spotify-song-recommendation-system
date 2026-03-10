@@ -48,12 +48,10 @@ spotify-song-recommendation-system
 │
 
 ├── dataset/
-
 │   └── spotify_dataset.csv
 
 │
 ├── notebook/
-
 │   └── spotify_recommendation.ipynb
 
 │
