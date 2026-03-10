@@ -44,13 +44,20 @@ These features help the model understand the characteristics of each song.
 ## 📁 Project Structure
 
 spotify-song-recommendation-system
+
 │
+
 ├── dataset/
+
 │   └── spotify_dataset.csv
+
 │
 ├── notebook/
+
 │   └── spotify_recommendation.ipynb
+
 │
+
 └── README.md
 
 ---
